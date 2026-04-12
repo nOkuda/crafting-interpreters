@@ -1,6 +1,6 @@
 SOURCEFILES := $(shell find src/ -name '*.java' -print)
 
-compile: $(SOURCEFILES)
+bin/com/craftinginterpreters/lox/Lox.class: $(SOURCEFILES)
 	javac -d bin $(SOURCEFILES)
 
 clean:
