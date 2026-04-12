@@ -1,5 +1,9 @@
-run: Hello.class
-	java Hello
+SOURCEFILES := $(shell find src/ -name '*.java' -print)
 
-%.class: %.java
-	javac %.java
+compile: $(SOURCEFILES)
+	javac -d bin $(SOURCEFILES)
+
+clean:
+	rm -rf bin/com
+
+.PHONY: clean
