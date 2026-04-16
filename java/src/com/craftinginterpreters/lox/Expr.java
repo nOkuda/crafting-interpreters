@@ -1,9 +1,7 @@
 package com.craftinginterpreters.lox;
 
-abstract class ExprType {
-    interface Expr {
-        <R> R accept(Visitor<R> visitor);
-    }
+interface Expr {
+    <R> R accept(Visitor<R> visitor);
 
     interface Visitor<R> {
         R visitBinaryExpr(Binary expr);
